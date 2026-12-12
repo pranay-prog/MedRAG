@@ -1,5 +1,7 @@
 # Drug Intelligence System
 
+> **Credit:** the code in this repository comes from [vineela-creates/drug-intelligence-system](https://github.com/vineela-creates/drug-intelligence-system).
+
 An AI-powered **Spring Boot microservice** that provides intelligent drug information using **Retrieval-Augmented Generation (RAG)**, semantic vector search, fuzzy matching, and multi-layer caching.
 
 The system combines structured drug data with vector-based retrieval and an LLM to generate contextual drug information while providing source references and confidence scores.
